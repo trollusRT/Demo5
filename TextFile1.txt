@@ -1,4 +1,2 @@
 This is text file 1. 
 
-This is a change.
-
